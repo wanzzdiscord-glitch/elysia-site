@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elysia Music — Unduh APK</title>
+<meta name="description" content="Elysia Music: pemutar musik Android bergaya Liquid Glass. Halus, ekspresif, dan dapat dikustomisasi sepenuhnya. Unduh APK resmi di sini.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Elysia Music — Unduh APK">
+<meta property="og:description" content="Pemutar musik Android bergaya Liquid Glass. Rilis 19 Desember 2026.">
+<meta property="og:image" content="https://elysia.by-wanz.my.id/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Elysia Music"><img src="assets/logo.png" alt="" width="44" height="27"><span>ELYSIA</span></a>
+  <nav class="links">
+    <a href="#fitur">Fitur</a><a href="#ikon">Ikon</a><a href="#update">Update</a><a href="#instal">Instal</a>
+  </nav>
+  <a class="btn btn-sm" id="navDl" href="#unduh">Unduh</a>
+</header>
+
+<main id="top">
+  <section class="hero" id="unduh">
+    <div class="halo"></div>
+    <img class="hero-logo" src="assets/logo.png" alt="Logo Elysia" width="360" height="220">
+    <p class="eyebrow" id="verPill">ELYSIA MUSIC</p>
+    <h1>ELYSIA</h1>
+    <p class="lead">Merancang pengalaman mendengarkan musik yang <b>halus</b>, <b>ekspresif</b>, dan dapat dikustomisasi sepenuhnya di Android.</p>
+
+    <div class="cd" id="countdown" hidden>
+      <div class="cd-label">Rilis dalam</div>
+      <div class="cd-grid">
+        <div><b id="cdD">00</b><span>hari</span></div>
+        <div><b id="cdH">00</b><span>jam</span></div>
+        <div><b id="cdM">00</b><span>menit</span></div>
+        <div><b id="cdS">00</b><span>detik</span></div>
+      </div>
+      <div class="cd-date" id="cdDate"></div>
+    </div>
+
+    <a class="btn btn-lg" id="dlBtn" href="#" aria-disabled="true"><span id="dlText">Memuat…</span></a>
+    <ul class="chips" id="chips"></ul>
+    <a class="ghost" href="#video">▶ Lihat video promo</a>
+  </section>
+
+  <section id="fitur" class="sec">
+    <h2 class="rv">Semua yang kamu butuh,<br>dalam satu aplikasi</h2>
+    <div class="grid">
+      <article class="card rv"><i>◈</i><h3>Liquid Glass</h3><p>Tampilan kaca yang halus dan elegan, lengkap dengan mode Editorial untuk suasana berbeda.</p></article>
+      <article class="card rv"><i>✦</i><h3>14 Tema Bergaya</h3><p>Dari hujan meteor Star Rail, sakura, aurora, sampai neon dan senja keemasan.</p></article>
+      <article class="card rv"><i>◉</i><h3>15 Ikon HD</h3><p>Ganti ikon aplikasi sesukamu. Logo di dalam aplikasi ikut berubah.</p></article>
+      <article class="card rv"><i>▣</i><h3>Widget Layar Utama</h3><p>Kontrol musik langsung dari homescreen lewat widget kaca bergaya 3D.</p></article>
+      <article class="card rv"><i>♪</i><h3>Lirik</h3><p>Ikuti lirik saat lagu diputar, lalu bagikan jadi kartu atau video.</p></article>
+      <article class="card rv"><i>◐</i><h3>Wrapped Bulanan</h3><p>Rekap musik favoritmu tiap bulan: menit mendengar, lagu, dan artis teratas.</p></article>
+      <article class="card rv wide"><i>🔥</i><h3>Streak, Level &amp; Misi Harian</h3><p>Dengarkan setiap hari untuk menjaga streak, naik dari level 1 sampai 10, dan selesaikan misi harian.</p></article>
+    </div>
+  </section>
+
+  <section id="video" class="sec">
+    <h2 class="rv">Lihat Elysia beraksi</h2>
+    <div class="vid rv"><video controls playsinline preload="none" poster="assets/poster.jpg"><source src="assets/promo.mp4" type="video/mp4"></video></div>
+  </section>
+
+  <section id="ikon" class="sec">
+    <h2 class="rv">15 ikon, satu karakter</h2>
+    <p class="sub rv">Pilih gaya yang paling cocok dengan layar utamamu.</p>
+    <div class="icons" id="icons"></div>
+  </section>
+
+  <section id="update" class="sec">
+    <h2 class="rv">Riwayat update</h2>
+    <div class="tl" id="timeline"><p class="muted">Memuat…</p></div>
+  </section>
+
+  <section id="instal" class="sec">
+    <h2 class="rv">Cara instal</h2>
+    <ol class="steps">
+      <li class="rv"><b>Unduh APK</b><span>Tekan tombol Unduh di atas. File sekitar <em id="sizeInline">30 MB</em>.</span></li>
+      <li class="rv"><b>Izinkan sumber tidak dikenal</b><span>Saat diminta, aktifkan izin instal dari browser atau file manager yang kamu pakai.</span></li>
+      <li class="rv"><b>Buka file dan instal</b><span>Ketuk file APK di folder Download, lalu pilih Instal.</span></li>
+      <li class="rv"><b>Update? Instal langsung di atasnya</b><span>Jangan uninstall dulu supaya datamu tetap aman.</span></li>
+    </ol>
+    <div class="faq">
+      <details class="rv"><summary>HP apa saja yang didukung?</summary><p>Android 7.0 ke atas dengan prosesor arm64-v8a, yaitu hampir semua HP Android keluaran 2017 ke atas.</p></details>
+      <details class="rv"><summary>Kenapa muncul peringatan keamanan?</summary><p>Itu peringatan standar Android untuk aplikasi yang dipasang di luar Play Store. Bandingkan kode SHA-256 file yang kamu unduh dengan kode di bawah tombol unduh untuk memastikan file-nya asli.</p></details>
+      <details class="rv"><summary>Apakah datanya hilang saat update?</summary><p>Tidak, selama kamu menginstal langsung di atas versi lama tanpa uninstall.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/logo.png" alt="" width="64" height="39">
+  <p>© 2026 Elysia Music · by wanz</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
