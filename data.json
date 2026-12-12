@@ -12,9 +12,9 @@
   "version": "1.0.0",
   "date": "2026-12-19",
   "notes": ["Identitas baru: nama Elysia dan logo E di seluruh aplikasi, mulai dari ikon launcher, notifikasi, widget, sampai Wrapped", "15 ikon HD gaya baru, semuanya memakai logo Elysia", "Halaman Tentang yang lebih bersih, lengkap dengan credit by wanz", "Fitur inti: Liquid Glass, 14 tema bergaya, widget layar utama, lirik, Wrapped bulanan, streak, level, dan misi harian"],
-  "file": null,
-  "size": null,
-  "sha256": null
+  "file": "Elysia-1.0.0.apk",
+  "size": 32799931,
+  "sha256": "ef96083af171ad3cb0b3aea8c338685222e6251d122003b85934d4215f52693f"
 }
 
 ]
