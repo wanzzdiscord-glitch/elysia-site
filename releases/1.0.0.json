@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
   "date": "2026-12-19",
-  "notes": ["Tampilan Liquid Glass dengan 14 tema bergaya", "Widget layar utama, lirik, dan Wrapped bulanan", "Streak, level, dan misi harian", "Dengarkan Bersama online dan kartu di beranda", "Render video lirik tetap jalan saat pindah aplikasi"],
+  "notes": ["Tampilan Liquid Glass dengan 14 tema bergaya", "Widget layar utama, lirik, dan Wrapped bulanan", "Streak, level, dan misi harian", "Dengarkan Bersama online dan kartu di beranda", "Video lirik: render tetap jalan di latar belakang dan durasi penuh"],
   "file": "Elysia-1.0.0.apk",
-  "size": 39394331,
-  "sha256": "d4d9a3f1aa8f9e557a8431f58b56281f49a09f29559604cd236199f478b59c92"
+  "size": 39394311,
+  "sha256": "eec11be3a655fd88fd8f8ab223304e8164903de9adc29aa7b8fcbdf0935a7353"
 }
