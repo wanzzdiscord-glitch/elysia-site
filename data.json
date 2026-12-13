@@ -11,10 +11,10 @@
 {
   "version": "1.0.0",
   "date": "2026-12-19",
-  "notes": ["Tampilan Liquid Glass dengan 14 tema bergaya", "Widget layar utama, lirik, dan Wrapped bulanan", "Streak, level, dan misi harian", "Dengarkan Bersama lewat Wi-Fi lokal", "Perbaikan lagu yang macet saat buffering"],
+  "notes": ["Tampilan Liquid Glass dengan 14 tema bergaya", "Widget layar utama, lirik, dan Wrapped bulanan", "Streak, level, dan misi harian", "Dengarkan Bersama online dan kartu di beranda", "Perbaikan video lirik untuk lagu panjang"],
   "file": "Elysia-1.0.0.apk",
-  "size": 39386479,
-  "sha256": "1a887fa078383945727b01f868a7b8e3a1866c0bf1a63890de71aae90444f643"
+  "size": 39389799,
+  "sha256": "b7e9ae1d12646fc37f75547d19ecb9a1005faa17f94d6221fd0c853d068e7f88"
 }
 
 ]
