@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "date": "2026-12-19",
-  "notes": ["Identitas baru: nama Elysia dan logo E di seluruh aplikasi, mulai dari ikon launcher, notifikasi, widget, sampai Wrapped", "15 ikon HD gaya baru, semuanya memakai logo Elysia", "Halaman Tentang yang lebih bersih, lengkap dengan credit by wanz", "Fitur inti: Liquid Glass, 14 tema bergaya, widget layar utama, lirik, Wrapped bulanan, streak, level, dan misi harian"],
+  "notes": ["Tampilan Liquid Glass dengan 14 tema bergaya", "Widget layar utama, lirik, dan Wrapped bulanan", "Streak, level, dan misi harian", "Dengarkan Bersama lewat Wi-Fi lokal", "Perbaikan lagu yang macet saat buffering"],
   "file": "Elysia-1.0.0.apk",
   "size": 39386479,
   "sha256": "1a887fa078383945727b01f868a7b8e3a1866c0bf1a63890de71aae90444f643"
