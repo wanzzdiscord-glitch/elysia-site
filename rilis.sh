@@ -58,6 +58,7 @@ cat > version.json <<EOF
   "versionCode": $CODE,
   "versionName": "$V",
   "url": "https://elysia.by-wanzz.my.id/download/$F",
+  "forceAfterDays": ${FORCE_AFTER_DAYS:-3},
   "changelog": "$CHANGELOG"
 }
 EOF
