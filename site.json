@@ -2,6 +2,6 @@
   "name": "Elysia Music",
   "releaseAt": "2026-12-19T00:00:00+07:00",
   "minAndroid": "7.0",
-  "abi": "arm64-v8a",
+  "abi": "Universal (arm64 + arm32)",
   "author": "wanz"
 }
